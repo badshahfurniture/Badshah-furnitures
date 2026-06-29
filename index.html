@@ -1,53 +1,242 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Badshah Furnitures</title>
-  <style>
-    body {
-      font-family: Arial;
-      margin: 0;
-      background: #f5f5f5;
-    }
-    header {
-      background: #5a3e2b;
-      color: white;
-      padding: 20px;
-      text-align: center;
-    }
-    section {
-      padding: 20px;
-      background: white;
-      margin: 10px;
-      border-radius: 10px;
-    }
-    .btn {
-      background: green;
-      color: white;
-      padding: 10px 15px;
-      text-decoration: none;
-      border-radius: 5px;
-      display: inline-block;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Badshah Furnitures | Moradabad Premium Furniture Store</title>
+
+<meta name="description" content="Badshah Furnitures Moradabad - Premium custom wooden furniture. Beds, sofas, wardrobes, dining sets. Custom designs available.">
+<meta name="keywords" content="furniture moradabad, badshah furnitures, wooden bed, sofa set, custom furniture">
+
+<style>
+:root {
+  --primary:#1f140e;
+  --accent:#b5651d;
+  --bg:#f6f1eb;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: #222;
+}
+
+/* HEADER */
+header {
+  background: var(--primary);
+  color: white;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+}
+
+header h1 {
+  font-size: 18px;
+}
+
+header nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+header nav a:hover {
+  color: var(--accent);
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+  url('https://images.unsplash.com/photo-1505691938895-1758d7feb511') center/cover;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+}
+
+.hero h2 { font-size: 55px; margin:0; }
+.hero p { font-size: 18px; }
+
+.btn {
+  margin-top: 15px;
+  background: var(--accent);
+  color: white;
+  padding: 12px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+/* SECTION */
+section {
+  padding: 70px 20px;
+  text-align:center;
+}
+
+h2 { font-size: 30px; }
+
+/* PRODUCTS */
+.products {
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap:20px;
+  margin-top:30px;
+}
+
+.card {
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+.card-body {
+  padding:15px;
+  text-align:left;
+}
+
+.price {
+  color: var(--accent);
+  font-weight:bold;
+}
+
+/* FEATURES */
+.features {
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap:15px;
+}
+
+.feature {
+  background:white;
+  padding:20px;
+  border-radius:10px;
+}
+
+/* FOOTER */
+footer {
+  background: var(--primary);
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+
+/* FLOAT WHATSAPP */
+.whatsapp {
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:#25D366;
+  color:white;
+  padding:14px;
+  border-radius:50px;
+  text-decoration:none;
+}
+</style>
 </head>
+
 <body>
 
 <header>
   <h1>Badshah Furnitures</h1>
-  <p>Moradabad | Custom Furniture Specialists</p>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#features">Why Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
 
-<section>
-  <h2>Welcome</h2>
-  <p>We make premium quality custom furniture for your home and office.</p>
+<!-- HERO -->
+<div class="hero" id="home">
+  <h2>Premium Furniture Brand</h2>
+  <p>Custom Wooden Furniture in Moradabad</p>
   <a class="btn" href="tel:8394827859">Call Now</a>
+</div>
+
+<!-- FEATURES -->
+<section id="features">
+  <h2>Why Customers Trust Us</h2>
+
+  <div class="features">
+    <div class="feature">🪵 Premium Wood Quality</div>
+    <div class="feature">🛠 Custom Furniture Design</div>
+    <div class="feature">💰 Factory Pricing</div>
+    <div class="feature">🚚 Home Delivery</div>
+    <div class="feature">⭐ Trusted Local Brand</div>
+    <div class="feature">📐 Made to Order</div>
+  </div>
 </section>
 
-<section>
-  <h2>Contact</h2>
-  <p>Phone: 8394827859</p>
-  <p>Location: Moradabad, Uttar Pradesh</p>
+<!-- PRODUCTS -->
+<section id="products">
+  <h2>Our Furniture Collection</h2>
+
+  <div class="products">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511">
+      <div class="card-body">
+        <h3>Luxury Bed Set</h3>
+        <p class="price">₹12,999 onwards</p>
+        <a class="btn" href="https://wa.me/918394827859?text=I want Bed Set from Badshah Furnitures">Order Now</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1501045661006-fcebe0257c3f">
+      <div class="card-body">
+        <h3>Designer Sofa Set</h3>
+        <p class="price">₹9,999 onwards</p>
+        <a class="btn" href="https://wa.me/918394827859?text=I want Sofa Set">Order Now</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a">
+      <div class="card-body">
+        <h3>Wooden Wardrobe</h3>
+        <p class="price">₹14,999 onwards</p>
+        <a class="btn" href="https://wa.me/918394827859?text=I want Wardrobe">Order Now</a>
+      </div>
+    </div>
+
+  </div>
 </section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Badshah Furnitures</h2>
+  <p>📍 Moradabad, Uttar Pradesh</p>
+  <p>📞 8394827859</p>
+  <a class="btn" href="https://wa.me/918394827859">WhatsApp Us</a>
+</section>
+
+<footer>
+  © 2026 Badshah Furnitures | Moradabad Furniture Brand
+</footer>
+
+<a class="whatsapp" href="https://wa.me/918394827859">WhatsApp</a>
 
 </body>
 </html>
